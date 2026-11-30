@@ -1,0 +1,40 @@
+{
+  "presets": {
+    "universal": {
+      "description": "六项通用工程方法论（不含数据库与发版说明）",
+      "skills": [
+        "agent-notes",
+        "bug-record",
+        "code-review",
+        "git-workflow",
+        "project-docs",
+        "stable-tests"
+      ]
+    },
+    "backend": {
+      "description": "通用工程方法论 + 通用数据库设计与迁移规范",
+      "skills": [
+        "agent-notes",
+        "bug-record",
+        "code-review",
+        "database-standards",
+        "git-workflow",
+        "project-docs",
+        "stable-tests"
+      ]
+    },
+    "full": {
+      "description": "完整套件（六项通用方法论 + 数据库规范 + 发版说明）",
+      "skills": [
+        "agent-notes",
+        "bug-record",
+        "code-review",
+        "database-standards",
+        "git-workflow",
+        "project-docs",
+        "release-notes",
+        "stable-tests"
+      ]
+    }
+  }
+}
