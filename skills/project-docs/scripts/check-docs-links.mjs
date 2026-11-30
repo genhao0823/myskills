@@ -42,7 +42,7 @@ function requireArgValue(argv, index, flag) {
 function parseCliArgs(argv) {
     const options = {
         root: null,
-        rootDocs: ["README.md", "AGENTS.md", "CLAUDE.md", "CONTRIBUTING.md", "SECURITY.md"],
+        rootDocs: ["README.md", "AGENTS.md", "CONTRIBUTING.md", "SECURITY.md"],
         scanDirs: [".agents", "docs", ".github"],
         checkedPrefixes: [".agents/", "docs/", ".github/"],
         help: false,

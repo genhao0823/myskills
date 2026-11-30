@@ -23,7 +23,6 @@
 | :--- | :--- |
 | [AGENTS.single-repo.md](templates/AGENTS.single-repo.md) | 单仓库标准 `AGENTS.md` 入口模板（任务路由、诚实交付、进程清理、Git 授权与验证矩阵） |
 | [AGENTS.workspace-router.md](templates/AGENTS.workspace-router.md) | 多仓库工作区顶层薄路由 `AGENTS.md` 模板 |
-| [CLAUDE.md](templates/CLAUDE.md) | 转发至 `AGENTS.md` 的薄入口 |
 | [notes-skeleton/](templates/notes-skeleton/AGENTS.md) | `.agents/notes/` 完整初始化骨架（`manifest.json` + 4 生命周期 × 6 分类） |
 | [bug-record-skeleton/](templates/bug-record-skeleton/AGENTS.md) | `docs/bug-records/AGENTS.md` 目录守卫 |
 | [ops-runbook/](templates/ops-runbook/SKILL.template.md) | **脱敏运维 Skill 模板**（触发词表、只读 vs 变更红线、发版/回滚与凭据隔离框架） |
@@ -68,7 +67,7 @@ node scripts/init-project.mjs \
 
 ### 方式 2：单目录拷贝
 
-每个 `skills/<name>/` 均完全自包含，直接把需要的目录复制到目标项目的 `.agents/skills/`（或 `.claude/skills/`）下即可生效。
+每个 `skills/<name>/` 均完全自包含，直接把需要的目录复制到目标项目的 `.agents/skills/` 下即可生效。
 
 ### 方式 3：作为插件或全局 Skill 零拷贝挂载
 

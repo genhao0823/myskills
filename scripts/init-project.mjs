@@ -70,7 +70,7 @@ function usage(exitCode = 0) {
             "  --project-slug <slug>       项目小写英文标识（用于运维模板命名）",
             "  --default-branch <分支名>   PR 默认目标分支（默认：preview）",
             "  --workspace-router          生成多仓库工作区顶层薄路由 AGENTS.md",
-            "  --no-agents-md              不生成根 AGENTS.md 与 CLAUDE.md",
+            "  --no-agents-md              不生成根 AGENTS.md",
             "",
             "附加治理模板：",
             "  --with-notes                初始化 .agents/notes/ 完整骨架",
@@ -337,7 +337,7 @@ function main() {
         );
     }
 
-    // 2. 安装 AGENTS.md 与 CLAUDE.md
+    // 2. 安装 AGENTS.md
     if (!options.noAgentsMd) {
         const agentsTemplateName = options.workspaceRouter
             ? "AGENTS.workspace-router.md"
@@ -356,7 +356,6 @@ function main() {
             }
             writeFileSync(agentsDest, content, "utf8");
         });
-        copyFileItem(join(templatesRoot, "CLAUDE.md"), join(targetRoot, "CLAUDE.md"), false);
     }
 
     // 3. 可选：.agents/notes/ 骨架
