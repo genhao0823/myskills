@@ -38,7 +38,7 @@ const SKILL_ROUTE_LABELS = {
         path: ".agents/skills/database-standards/SKILL.md",
     },
     "git-workflow": {
-        task: "分支选择、原子提交、安全推送、worktree 隔离与 PR 交付",
+        task: "开工前 Issue 查重与认领、分支选择、原子提交、安全推送、worktree 隔离与 PR 交付",
         path: ".agents/skills/git-workflow/SKILL.md",
     },
     "project-docs": {

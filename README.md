@@ -12,7 +12,7 @@
 | [bug-record](skills/bug-record/SKILL.md) | 缺陷记录、跨端归因（`B/F/X` 或 `BUG` 编号）、事实/推断分级与同文件修复回写 | `bug-entry.md`、`test-round-index.md` |
 | [code-review](skills/code-review/SKILL.md) | 提交前本地代码自审（P0–P3 分级、≥80% 置信度、只追本次引入、成熟能力复用审查） | `review-policy.md`、`finding-severity.md`、`local-review.md`、`output-template.md` |
 | [database-standards](skills/database-standards/SKILL.md) | **通用数据库规范**（不限于 MySQL：建表/命名/类型/索引/查询/并发/迁移只追加/破坏性操作三步法） | `dialect-notes.md`（MySQL / PostgreSQL / SQLite / Redis / ES 速查） |
-| [git-workflow](skills/git-workflow/SKILL.md) | Conventional Commits、分支模型、原子提交、提 PR 前授权与安全推送纪律 | `safe-delivery.md`（worktree 隔离、单目的地核验、`--force-with-lease`、`merge-tree`） |
+| [git-workflow](skills/git-workflow/SKILL.md) | 开工前 Issue 查重与认领、Conventional Commits、分支模型、原子提交、提 PR 前授权与安全推送纪律 | `issue-intake.md`（查重命令、认领状态判定、`/claim` 评论格式）、`safe-delivery.md`（worktree 隔离、单目的地核验、`--force-with-lease`、`merge-tree`） |
 | [project-docs](skills/project-docs/SKILL.md) | `docs/` 分类结构、开发计划/日志/OpenAPI 3.1/协议/交接文档工作流 | `check-docs-links.mjs`、计划/日志/OpenAPI 模板 |
 | [release-notes](skills/release-notes/SKILL.md) | 面向终端用户的双语/中文发版说明编写、贡献者核验与发布前检查 | `release-note-template.md` |
 | [stable-tests](skills/stable-tests/SKILL.md) | 跨语言测试稳定性不变量（有界等待、禁 `sleep` 同步、资源必清理、豁免注解） | `verify-test-stability.mjs`（TS/Java/Rust/Swift/Go）、多栈指南 |
@@ -21,7 +21,7 @@
 
 | 路径 | 用途 |
 | :--- | :--- |
-| [AGENTS.single-repo.md](templates/AGENTS.single-repo.md) | 单仓库标准 `AGENTS.md` 入口模板（任务路由、诚实交付、进程清理、Git 授权与验证矩阵） |
+| [AGENTS.single-repo.md](templates/AGENTS.single-repo.md) | 单仓库标准 `AGENTS.md` 入口模板（任务路由、诚实交付、进程清理、Issue 先行与认领、Git 授权与验证矩阵） |
 | [AGENTS.workspace-router.md](templates/AGENTS.workspace-router.md) | 多仓库工作区顶层薄路由 `AGENTS.md` 模板 |
 | [notes-skeleton/](templates/notes-skeleton/AGENTS.md) | `.agents/notes/` 完整初始化骨架（`manifest.json` + 4 生命周期 × 6 分类） |
 | [bug-record-skeleton/](templates/bug-record-skeleton/AGENTS.md) | `docs/bug-records/AGENTS.md` 目录守卫 |

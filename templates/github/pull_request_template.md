@@ -9,6 +9,7 @@
 - [ ] 目标分支为约定集成分支（默认 `{{DEFAULT_BRANCH}}`）
 - [ ] 已与最新目标分支同步（rebase / merge）
 - [ ] 一个 PR 只聚焦一件事
+- [ ] 已关联 Issue 并完成认领（见「关联材料」）
 
 ## 验证
 
@@ -20,7 +21,8 @@
 
 ## 关联材料
 
-- 关联 Issue / 开发计划：`docs/plans/...`（如涉及）
+- 关联 Issue：`Closes #<N>` 或 `Refs #<N>`（必填；未走 Issue 流程的在此说明原因）
+- 开发计划：`docs/plans/...`（如涉及）
 - 决策笔记：`.agents/notes/...`（如涉及架构/契约/安全/数据库策略取舍）
 - 缺陷记录：`docs/bug-records/...`（如为缺陷修复）
 - 接口 / 协议契约：`docs/openapi/...` 或 `docs/protocol/...`（如涉及）
